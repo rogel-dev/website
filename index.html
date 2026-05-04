@@ -1,0 +1,2986 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="WordPress developer focused on speed, performance, and custom solutions."
+    />
+    <title>~/ROG-DEV — WordPress Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+/*! tailwindcss v4.2.4 | MIT License | https://tailwindcss.com */
+        @layer properties;
+        :root,
+        :root {
+          --color-background: #09090b;
+          --color-foreground: #fafafa;
+          --color-border: #27272a;
+          --color-primary: #06b6d4;
+          --color-primary-foreground: #083344;
+          --color-secondary: #18181b;
+          --color-secondary-foreground: #a1a1aa;
+          --color-muted: #18181b;
+          --color-muted-foreground: #71717a;
+          --radius-md: 4px;
+          --radius-lg: 8px;
+          --radius-xl: 12px;
+          --font-body: Inter;
+          --font-headings: IBM Plex Mono;
+          --text-xs: 12px;
+          --text-sm: 14px;
+          --text-base: 16px;
+          --text-lg: 18px;
+          --text-xl: 20px;
+          --text-2xl: 24px;
+          --text-3xl: 30px;
+          --text-4xl: 36px;
+          --text-5xl: 48px;
+          --text-6xl: 60px;
+          --font-sans:
+            ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+            "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+          --font-mono:
+            ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+            "Liberation Mono", "Courier New", monospace;
+          --spacing: 0.25rem;
+          --container-xl: 36rem;
+          --container-2xl: 42rem;
+          --container-3xl: 48rem;
+          --container-6xl: 72rem;
+          --text-xs--line-height: calc(1 / 0.75);
+          --text-sm--line-height: calc(1.25 / 0.875);
+          --text-base--line-height: calc(1.5 / 1);
+          --text-lg--line-height: calc(1.75 / 1.125);
+          --text-xl--line-height: calc(1.75 / 1.25);
+          --text-2xl--line-height: calc(2 / 1.5);
+          --text-3xl--line-height: calc(2.25 / 1.875);
+          --text-4xl--line-height: calc(2.5 / 2.25);
+          --text-5xl--line-height: 1;
+          --text-6xl--line-height: 1;
+          --font-weight-medium: 500;
+          --font-weight-semibold: 600;
+          --font-weight-bold: 700;
+          --tracking-tight: -0.025em;
+          --tracking-wider: 0.05em;
+          --leading-tight: 1.25;
+          --leading-relaxed: 1.625;
+          --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+          --blur-md: 12px;
+          --blur-2xl: 40px;
+          --blur-3xl: 64px;
+          --default-transition-duration: 150ms;
+          --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+          --default-font-family: var(--font-sans);
+          --default-mono-font-family: var(--font-mono);
+        }
+        @layer theme, base, components, utilities;
+        @layer theme;
+        @layer base {
+          *,
+          ::after,
+          ::before,
+          ::backdrop,
+          ::file-selector-button {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            border: 0 solid;
+          }
+          html,
+          :root {
+            line-height: 1.5;
+            -webkit-text-size-adjust: 100%;
+            tab-size: 4;
+            font-family: var(
+              --default-font-family,
+              ui-sans-serif,
+              system-ui,
+              sans-serif,
+              "Apple Color Emoji",
+              "Segoe UI Emoji",
+              "Segoe UI Symbol",
+              "Noto Color Emoji"
+            );
+            font-feature-settings: var(--default-font-feature-settings, normal);
+            font-variation-settings: var(
+              --default-font-variation-settings,
+              normal
+            );
+            -webkit-tap-highlight-color: transparent;
+          }
+          hr {
+            height: 0;
+            color: inherit;
+            border-top-width: 1px;
+          }
+          abbr:where([title]) {
+            -webkit-text-decoration: underline dotted;
+            text-decoration: underline dotted;
+          }
+          h1,
+          h2,
+          h3,
+          h4,
+          h5,
+          h6 {
+            font-size: inherit;
+            font-weight: inherit;
+          }
+          a {
+            color: inherit;
+            -webkit-text-decoration: inherit;
+            text-decoration: inherit;
+          }
+          b,
+          strong {
+            font-weight: bolder;
+          }
+          code,
+          kbd,
+          samp,
+          pre {
+            font-family: var(
+              --default-mono-font-family,
+              ui-monospace,
+              SFMono-Regular,
+              Menlo,
+              Monaco,
+              Consolas,
+              "Liberation Mono",
+              "Courier New",
+              monospace
+            );
+            font-feature-settings: var(
+              --default-mono-font-feature-settings,
+              normal
+            );
+            font-variation-settings: var(
+              --default-mono-font-variation-settings,
+              normal
+            );
+            font-size: 1em;
+          }
+          small {
+            font-size: 80%;
+          }
+          sub,
+          sup {
+            font-size: 75%;
+            line-height: 0;
+            position: relative;
+            vertical-align: baseline;
+          }
+          sub {
+            bottom: -0.25em;
+          }
+          sup {
+            top: -0.5em;
+          }
+          table {
+            text-indent: 0;
+            border-color: inherit;
+            border-collapse: collapse;
+          }
+          :-moz-focusring {
+            outline: auto;
+          }
+          progress {
+            vertical-align: baseline;
+          }
+          summary {
+            display: list-item;
+          }
+          ol,
+          ul,
+          menu {
+            list-style: none;
+          }
+          img,
+          svg,
+          video,
+          canvas,
+          audio,
+          iframe,
+          embed,
+          object {
+            display: block;
+            vertical-align: middle;
+          }
+          img,
+          video {
+            max-width: 100%;
+            height: auto;
+          }
+          button,
+          input,
+          select,
+          optgroup,
+          textarea,
+          ::file-selector-button {
+            font: inherit;
+            font-feature-settings: inherit;
+            font-variation-settings: inherit;
+            letter-spacing: inherit;
+            color: inherit;
+            border-radius: 0;
+            background-color: transparent;
+            opacity: 1;
+          }
+          :where(select:is([multiple], [size])) optgroup {
+            font-weight: bolder;
+          }
+          :where(select:is([multiple], [size])) optgroup option {
+            padding-inline-start: 20px;
+          }
+          ::file-selector-button {
+            margin-inline-end: 4px;
+          }
+          ::placeholder {
+            opacity: 1;
+          }
+          @supports (not (-webkit-appearance: -apple-pay-button)) or
+            (contain-intrinsic-size: 1px) {
+            ::placeholder {
+              color: currentcolor;
+              @supports (color: color-mix(in lab, red, red)) {
+                color: color-mix(in oklab, currentcolor 50%, transparent);
+              }
+            }
+          }
+          textarea {
+            resize: vertical;
+          }
+          ::-webkit-search-decoration {
+            -webkit-appearance: none;
+          }
+          ::-webkit-date-and-time-value {
+            min-height: 1lh;
+            text-align: inherit;
+          }
+          ::-webkit-datetime-edit {
+            display: inline-flex;
+          }
+          ::-webkit-datetime-edit-fields-wrapper {
+            padding: 0;
+          }
+          ::-webkit-datetime-edit,
+          ::-webkit-datetime-edit-year-field,
+          ::-webkit-datetime-edit-month-field,
+          ::-webkit-datetime-edit-day-field,
+          ::-webkit-datetime-edit-hour-field,
+          ::-webkit-datetime-edit-minute-field,
+          ::-webkit-datetime-edit-second-field,
+          ::-webkit-datetime-edit-millisecond-field,
+          ::-webkit-datetime-edit-meridiem-field {
+            padding-block: 0;
+          }
+          ::-webkit-calendar-picker-indicator {
+            line-height: 1;
+          }
+          :-moz-ui-invalid {
+            box-shadow: none;
+          }
+          button,
+          input:where([type="button"], [type="reset"], [type="submit"]),
+          ::file-selector-button {
+            appearance: button;
+          }
+          ::-webkit-inner-spin-button,
+          ::-webkit-outer-spin-button {
+            height: auto;
+          }
+          [hidden]:where(:not([hidden="until-found"])) {
+            display: none !important;
+          }
+        }
+        @layer utilities {
+          .absolute {
+            position: absolute;
+          }
+          .relative {
+            position: relative;
+          }
+          .sticky {
+            position: sticky;
+          }
+          .inset-0 {
+            inset: calc(var(--spacing) * 0);
+          }
+          .top-0 {
+            top: calc(var(--spacing) * 0);
+          }
+          .top-4 {
+            top: calc(var(--spacing) * 4);
+          }
+          .top-6 {
+            top: calc(var(--spacing) * 6);
+          }
+          .right-0 {
+            right: calc(var(--spacing) * 0);
+          }
+          .right-4 {
+            right: calc(var(--spacing) * 4);
+          }
+          .right-6 {
+            right: calc(var(--spacing) * 6);
+          }
+          .left-0 {
+            left: calc(var(--spacing) * 0);
+          }
+          .-z-10 {
+            z-index: calc(10 * -1);
+          }
+          .z-10 {
+            z-index: 10;
+          }
+          .z-50 {
+            z-index: 50;
+          }
+          .m-auto {
+            margin: auto;
+          }
+          .mx-4 {
+            margin-inline: calc(var(--spacing) * 4);
+          }
+          .mx-6 {
+            margin-inline: calc(var(--spacing) * 6);
+          }
+          .mx-auto {
+            margin-inline: auto;
+          }
+          .my-8 {
+            margin-block: calc(var(--spacing) * 8);
+          }
+          .my-12 {
+            margin-block: calc(var(--spacing) * 12);
+          }
+          .mt-0\.5 {
+            margin-top: calc(var(--spacing) * 0.5);
+          }
+          .mt-4 {
+            margin-top: calc(var(--spacing) * 4);
+          }
+          .mt-8 {
+            margin-top: calc(var(--spacing) * 8);
+          }
+          .mt-auto {
+            margin-top: auto;
+          }
+          .mr-1\.5 {
+            margin-right: calc(var(--spacing) * 1.5);
+          }
+          .mb-1 {
+            margin-bottom: calc(var(--spacing) * 1);
+          }
+          .mb-2 {
+            margin-bottom: calc(var(--spacing) * 2);
+          }
+          .mb-3 {
+            margin-bottom: calc(var(--spacing) * 3);
+          }
+          .mb-4 {
+            margin-bottom: calc(var(--spacing) * 4);
+          }
+          .mb-6 {
+            margin-bottom: calc(var(--spacing) * 6);
+          }
+          .mb-8 {
+            margin-bottom: calc(var(--spacing) * 8);
+          }
+          .mb-10 {
+            margin-bottom: calc(var(--spacing) * 10);
+          }
+          .ml-2 {
+            margin-left: calc(var(--spacing) * 2);
+          }
+          .ml-4 {
+            margin-left: calc(var(--spacing) * 4);
+          }
+          .block {
+            display: block;
+          }
+          .flex {
+            display: flex;
+          }
+          .grid {
+            display: grid;
+          }
+          .hidden {
+            display: none;
+          }
+          .inline-flex {
+            display: inline-flex;
+          }
+          .aspect-\[4\/3\] {
+            aspect-ratio: 4/3;
+          }
+          .size-\[14px\] {
+            width: 14px;
+            height: 14px;
+          }
+          .size-\[16px\] {
+            width: 16px;
+            height: 16px;
+          }
+          .size-\[24px\] {
+            width: 24px;
+            height: 24px;
+          }
+          .size-\[36px\] {
+            width: 36px;
+            height: 36px;
+          }
+          .size-\[48px\] {
+            width: 48px;
+            height: 48px;
+          }
+          .size-\[64px\] {
+            width: 64px;
+            height: 64px;
+          }
+          .h-2\.5 {
+            height: calc(var(--spacing) * 2.5);
+          }
+          .h-3 {
+            height: calc(var(--spacing) * 3);
+          }
+          .h-8 {
+            height: calc(var(--spacing) * 8);
+          }
+          .h-10 {
+            height: calc(var(--spacing) * 10);
+          }
+          .h-12 {
+            height: calc(var(--spacing) * 12);
+          }
+          .h-16 {
+            height: calc(var(--spacing) * 16);
+          }
+          .h-48 {
+            height: calc(var(--spacing) * 48);
+          }
+          .h-\[200px\] {
+            height: 200px;
+          }
+          .h-\[310px\] {
+            height: 310px;
+          }
+          .h-full {
+            height: 100%;
+          }
+          .min-h-screen {
+            min-height: 100vh;
+          }
+          .w-1 {
+            width: calc(var(--spacing) * 1);
+          }
+          .w-2\.5 {
+            width: calc(var(--spacing) * 2.5);
+          }
+          .w-3 {
+            width: calc(var(--spacing) * 3);
+          }
+          .w-10 {
+            width: calc(var(--spacing) * 10);
+          }
+          .w-12 {
+            width: calc(var(--spacing) * 12);
+          }
+          .w-\[200px\] {
+            width: 200px;
+          }
+          .w-\[310px\] {
+            width: 310px;
+          }
+          .w-full {
+            width: 100%;
+          }
+          .max-w-2xl {
+            max-width: var(--container-2xl);
+          }
+          .max-w-3xl {
+            max-width: var(--container-3xl);
+          }
+          .max-w-6xl {
+            max-width: var(--container-6xl);
+          }
+          .max-w-xl {
+            max-width: var(--container-xl);
+          }
+          .shrink-0 {
+            flex-shrink: 0;
+          }
+          .flex-grow {
+            flex-grow: 1;
+          }
+          .animate-pulse {
+            animation: var(--animate-pulse);
+          }
+          .grid-cols-1 {
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+          }
+          .flex-col {
+            flex-direction: column;
+          }
+          .flex-wrap {
+            flex-wrap: wrap;
+          }
+          .items-center {
+            align-items: center;
+          }
+          .items-start {
+            align-items: flex-start;
+          }
+          .justify-between {
+            justify-content: space-between;
+          }
+          .justify-center {
+            justify-content: center;
+          }
+          .gap-2 {
+            gap: calc(var(--spacing) * 2);
+          }
+          .gap-3 {
+            gap: calc(var(--spacing) * 3);
+          }
+          .gap-4 {
+            gap: calc(var(--spacing) * 4);
+          }
+          .gap-6 {
+            gap: calc(var(--spacing) * 6);
+          }
+          .gap-8 {
+            gap: calc(var(--spacing) * 8);
+          }
+          .gap-12 {
+            gap: calc(var(--spacing) * 12);
+          }
+          .space-y-4 {
+            :where(& > :not(:last-child)) {
+              --tw-space-y-reverse: 0;
+              margin-block-start: calc(
+                calc(var(--spacing) * 4) * var(--tw-space-y-reverse)
+              );
+              margin-block-end: calc(
+                calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse))
+              );
+            }
+          }
+          .overflow-hidden {
+            overflow: hidden;
+          }
+          .rounded-full {
+            border-radius: calc(infinity * 1px);
+          }
+          .rounded-lg {
+            border-radius: var(--radius-lg);
+          }
+          .rounded-md {
+            border-radius: var(--radius-md);
+          }
+          .rounded-xl {
+            border-radius: var(--radius-xl);
+          }
+          .border {
+            border-style: var(--tw-border-style);
+            border-width: 1px;
+          }
+          .border-y {
+            border-block-style: var(--tw-border-style);
+            border-block-width: 1px;
+          }
+          .border-t {
+            border-top-style: var(--tw-border-style);
+            border-top-width: 1px;
+          }
+          .border-b {
+            border-bottom-style: var(--tw-border-style);
+            border-bottom-width: 1px;
+          }
+          .border-border {
+            border-color: var(--color-border);
+          }
+          .border-border\/50 {
+            border-color: color-mix(in srgb, #27272a 50%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              border-color: color-mix(
+                in oklab,
+                var(--color-border) 50%,
+                transparent
+              );
+            }
+          }
+          .bg-background {
+            background-color: var(--color-background);
+          }
+          .bg-background\/80 {
+            background-color: color-mix(in srgb, #09090b 80%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              background-color: color-mix(
+                in oklab,
+                var(--color-background) 80%,
+                transparent
+              );
+            }
+          }
+          .bg-border {
+            background-color: var(--color-border);
+          }
+          .bg-muted {
+            background-color: var(--color-muted);
+          }
+          .bg-primary {
+            background-color: var(--color-primary);
+          }
+          .bg-primary\/10 {
+            background-color: color-mix(in srgb, #06b6d4 10%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              background-color: color-mix(
+                in oklab,
+                var(--color-primary) 10%,
+                transparent
+              );
+            }
+          }
+          .bg-primary\/20 {
+            background-color: color-mix(in srgb, #06b6d4 20%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              background-color: color-mix(
+                in oklab,
+                var(--color-primary) 20%,
+                transparent
+              );
+            }
+          }
+          .bg-secondary {
+            background-color: var(--color-secondary);
+          }
+          .bg-secondary\/30 {
+            background-color: color-mix(in srgb, #18181b 30%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              background-color: color-mix(
+                in oklab,
+                var(--color-secondary) 30%,
+                transparent
+              );
+            }
+          }
+          .bg-secondary\/50 {
+            background-color: color-mix(in srgb, #18181b 50%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              background-color: color-mix(
+                in oklab,
+                var(--color-secondary) 50%,
+                transparent
+              );
+            }
+          }
+          .bg-transparent {
+            background-color: transparent;
+          }
+          .bg-gradient-to-tr {
+            --tw-gradient-position: to top right in oklab;
+            background-image: linear-gradient(var(--tw-gradient-stops));
+          }
+          .bg-\[linear-gradient\(to_right\,\#80808012_1px\,transparent_1px\)\,linear-gradient\(to_bottom\,\#80808012_1px\,transparent_1px\)\] {
+            background-image:
+              linear-gradient(to right, #80808012 1px, transparent 1px),
+              linear-gradient(to bottom, #80808012 1px, transparent 1px);
+          }
+          .from-background\/80 {
+            --tw-gradient-from: color-mix(in srgb, #09090b 80%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              --tw-gradient-from: color-mix(
+                in oklab,
+                var(--color-background) 80%,
+                transparent
+              );
+            }
+            --tw-gradient-stops: var(
+              --tw-gradient-via-stops,
+              var(--tw-gradient-position),
+              var(--tw-gradient-from) var(--tw-gradient-from-position),
+              var(--tw-gradient-to) var(--tw-gradient-to-position)
+            );
+          }
+          .via-transparent {
+            --tw-gradient-via: transparent;
+            --tw-gradient-via-stops:
+              var(--tw-gradient-position),
+              var(--tw-gradient-from) var(--tw-gradient-from-position),
+              var(--tw-gradient-via) var(--tw-gradient-via-position),
+              var(--tw-gradient-to) var(--tw-gradient-to-position);
+            --tw-gradient-stops: var(--tw-gradient-via-stops);
+          }
+          .to-primary\/10 {
+            --tw-gradient-to: color-mix(in srgb, #06b6d4 10%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              --tw-gradient-to: color-mix(
+                in oklab,
+                var(--color-primary) 10%,
+                transparent
+              );
+            }
+            --tw-gradient-stops: var(
+              --tw-gradient-via-stops,
+              var(--tw-gradient-position),
+              var(--tw-gradient-from) var(--tw-gradient-from-position),
+              var(--tw-gradient-to) var(--tw-gradient-to-position)
+            );
+          }
+          .bg-\[size\:16px_16px\] {
+            background-size: 16px 16px;
+          }
+          .bg-\[size\:24px_24px\] {
+            background-size: 24px 24px;
+          }
+          .object-cover {
+            object-fit: cover;
+          }
+          .p-1 {
+            padding: calc(var(--spacing) * 1);
+          }
+          .p-2 {
+            padding: calc(var(--spacing) * 2);
+          }
+          .p-3 {
+            padding: calc(var(--spacing) * 3);
+          }
+          .p-6 {
+            padding: calc(var(--spacing) * 6);
+          }
+          .p-8 {
+            padding: calc(var(--spacing) * 8);
+          }
+          .px-2 {
+            padding-inline: calc(var(--spacing) * 2);
+          }
+          .px-3 {
+            padding-inline: calc(var(--spacing) * 3);
+          }
+          .px-4 {
+            padding-inline: calc(var(--spacing) * 4);
+          }
+          .px-6 {
+            padding-inline: calc(var(--spacing) * 6);
+          }
+          .px-8 {
+            padding-inline: calc(var(--spacing) * 8);
+          }
+          .py-1 {
+            padding-block: calc(var(--spacing) * 1);
+          }
+          .py-1\.5 {
+            padding-block: calc(var(--spacing) * 1.5);
+          }
+          .py-2 {
+            padding-block: calc(var(--spacing) * 2);
+          }
+          .py-3 {
+            padding-block: calc(var(--spacing) * 3);
+          }
+          .py-4 {
+            padding-block: calc(var(--spacing) * 4);
+          }
+          .py-8 {
+            padding-block: calc(var(--spacing) * 8);
+          }
+          .py-12 {
+            padding-block: calc(var(--spacing) * 12);
+          }
+          .py-16 {
+            padding-block: calc(var(--spacing) * 16);
+          }
+          .py-24 {
+            padding-block: calc(var(--spacing) * 24);
+          }
+          .pt-20 {
+            padding-top: calc(var(--spacing) * 20);
+          }
+          .pt-32 {
+            padding-top: calc(var(--spacing) * 32);
+          }
+          .pb-16 {
+            padding-bottom: calc(var(--spacing) * 16);
+          }
+          .pb-24 {
+            padding-bottom: calc(var(--spacing) * 24);
+          }
+          .text-center {
+            text-align: center;
+          }
+          .font-body {
+            font-family: var(--font-body);
+          }
+          .font-headings {
+            font-family: var(--font-headings);
+          }
+          .text-2xl {
+            font-size: var(--text-2xl);
+            line-height: var(--tw-leading, var(--text-2xl--line-height));
+          }
+          .text-3xl {
+            font-size: var(--text-3xl);
+            line-height: var(--tw-leading, var(--text-3xl--line-height));
+          }
+          .text-4xl {
+            font-size: var(--text-4xl);
+            line-height: var(--tw-leading, var(--text-4xl--line-height));
+          }
+          .text-5xl {
+            font-size: var(--text-5xl);
+            line-height: var(--tw-leading, var(--text-5xl--line-height));
+          }
+          .text-base {
+            font-size: var(--text-base);
+            line-height: var(--tw-leading, var(--text-base--line-height));
+          }
+          .text-lg {
+            font-size: var(--text-lg);
+            line-height: var(--tw-leading, var(--text-lg--line-height));
+          }
+          .text-sm {
+            font-size: var(--text-sm);
+            line-height: var(--tw-leading, var(--text-sm--line-height));
+          }
+          .text-xl {
+            font-size: var(--text-xl);
+            line-height: var(--tw-leading, var(--text-xl--line-height));
+          }
+          .text-xs {
+            font-size: var(--text-xs);
+            line-height: var(--tw-leading, var(--text-xs--line-height));
+          }
+          .text-\[10px\] {
+            font-size: 10px;
+          }
+          .leading-relaxed {
+            --tw-leading: var(--leading-relaxed);
+            line-height: var(--leading-relaxed);
+          }
+          .leading-tight {
+            --tw-leading: var(--leading-tight);
+            line-height: var(--leading-tight);
+          }
+          .font-bold {
+            --tw-font-weight: var(--font-weight-bold);
+            font-weight: var(--font-weight-bold);
+          }
+          .font-medium {
+            --tw-font-weight: var(--font-weight-medium);
+            font-weight: var(--font-weight-medium);
+          }
+          .font-semibold {
+            --tw-font-weight: var(--font-weight-semibold);
+            font-weight: var(--font-weight-semibold);
+          }
+          .tracking-tight {
+            --tw-tracking: var(--tracking-tight);
+            letter-spacing: var(--tracking-tight);
+          }
+          .tracking-wider {
+            --tw-tracking: var(--tracking-wider);
+            letter-spacing: var(--tracking-wider);
+          }
+          .text-border {
+            color: var(--color-border);
+          }
+          .text-foreground {
+            color: var(--color-foreground);
+          }
+          .text-muted-foreground {
+            color: var(--color-muted-foreground);
+          }
+          .text-primary {
+            color: var(--color-primary);
+          }
+          .text-primary-foreground {
+            color: var(--color-primary-foreground);
+          }
+          .text-secondary-foreground {
+            color: var(--color-secondary-foreground);
+          }
+          .uppercase {
+            text-transform: uppercase;
+          }
+          .opacity-0 {
+            opacity: 0%;
+          }
+          .opacity-20 {
+            opacity: 20%;
+          }
+          .opacity-50 {
+            opacity: 50%;
+          }
+          .opacity-70 {
+            opacity: 70%;
+          }
+          .opacity-80 {
+            opacity: 80%;
+          }
+          .mix-blend-luminosity {
+            mix-blend-mode: luminosity;
+          }
+          .mix-blend-overlay {
+            mix-blend-mode: overlay;
+          }
+          .shadow-2xl {
+            --tw-shadow: 0 25px 50px -12px
+              var(--tw-shadow-color, rgb(0 0 0 / 0.25));
+            box-shadow:
+              var(--tw-inset-shadow), var(--tw-inset-ring-shadow),
+              var(--tw-ring-offset-shadow), var(--tw-ring-shadow),
+              var(--tw-shadow);
+          }
+          .shadow-xl {
+            --tw-shadow:
+              0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)),
+              0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+            box-shadow:
+              var(--tw-inset-shadow), var(--tw-inset-ring-shadow),
+              var(--tw-ring-offset-shadow), var(--tw-ring-shadow),
+              var(--tw-shadow);
+          }
+          .shadow-primary\/5 {
+            --tw-shadow-color: color-mix(in srgb, #06b6d4 5%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              --tw-shadow-color: color-mix(
+                in oklab,
+                color-mix(in oklab, var(--color-primary) 5%, transparent)
+                  var(--tw-shadow-alpha),
+                transparent
+              );
+            }
+          }
+          .shadow-primary\/10 {
+            --tw-shadow-color: color-mix(in srgb, #06b6d4 10%, transparent);
+            @supports (color: color-mix(in lab, red, red)) {
+              --tw-shadow-color: color-mix(
+                in oklab,
+                color-mix(in oklab, var(--color-primary) 10%, transparent)
+                  var(--tw-shadow-alpha),
+                transparent
+              );
+            }
+          }
+          .blur-2xl {
+            --tw-blur: blur(var(--blur-2xl));
+            filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,)
+              var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,)
+              var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+          }
+          .blur-3xl {
+            --tw-blur: blur(var(--blur-3xl));
+            filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,)
+              var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,)
+              var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+          }
+          .blur-\[80px\] {
+            --tw-blur: blur(80px);
+            filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,)
+              var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,)
+              var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+          }
+          .blur-\[100px\] {
+            --tw-blur: blur(100px);
+            filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,)
+              var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,)
+              var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+          }
+          .backdrop-blur-md {
+            --tw-backdrop-blur: blur(var(--blur-md));
+            -webkit-backdrop-filter: var(--tw-backdrop-blur,)
+              var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,)
+              var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,)
+              var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,)
+              var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+            backdrop-filter: var(--tw-backdrop-blur,)
+              var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,)
+              var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,)
+              var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,)
+              var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+          }
+          .transition-colors {
+            transition-property:
+              color, background-color, border-color, outline-color,
+              text-decoration-color, fill, stroke, --tw-gradient-from,
+              --tw-gradient-via, --tw-gradient-to;
+            transition-timing-function: var(
+              --tw-ease,
+              var(--default-transition-timing-function)
+            );
+            transition-duration: var(
+              --tw-duration,
+              var(--default-transition-duration)
+            );
+          }
+          .transition-opacity {
+            transition-property: opacity;
+            transition-timing-function: var(
+              --tw-ease,
+              var(--default-transition-timing-function)
+            );
+            transition-duration: var(
+              --tw-duration,
+              var(--default-transition-duration)
+            );
+          }
+          .group-hover\:opacity-100 {
+            &:is(:where(.group):hover *) {
+              @media (hover: hover) {
+                opacity: 100%;
+              }
+            }
+          }
+          .hover\:border-primary {
+            &:hover {
+              @media (hover: hover) {
+                border-color: var(--color-primary);
+              }
+            }
+          }
+          .hover\:bg-muted {
+            &:hover {
+              @media (hover: hover) {
+                background-color: var(--color-muted);
+              }
+            }
+          }
+          .sm\:flex {
+            @media (width >= 40rem) {
+              display: flex;
+            }
+          }
+          .sm\:grid-cols-2 {
+            @media (width >= 40rem) {
+              grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+          }
+          .sm\:flex-row {
+            @media (width >= 40rem) {
+              flex-direction: row;
+            }
+          }
+          .md\:flex {
+            @media (width >= 48rem) {
+              display: flex;
+            }
+          }
+          .md\:grid-cols-2 {
+            @media (width >= 48rem) {
+              grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+          }
+          .md\:flex-row {
+            @media (width >= 48rem) {
+              flex-direction: row;
+            }
+          }
+          .md\:text-4xl {
+            @media (width >= 48rem) {
+              font-size: var(--text-4xl);
+              line-height: var(--tw-leading, var(--text-4xl--line-height));
+            }
+          }
+          .md\:text-6xl {
+            @media (width >= 48rem) {
+              font-size: var(--text-6xl);
+              line-height: var(--tw-leading, var(--text-6xl--line-height));
+            }
+          }
+          .lg\:block {
+            @media (width >= 64rem) {
+              display: block;
+            }
+          }
+          .lg\:grid-cols-2 {
+            @media (width >= 64rem) {
+              grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+          }
+          .lg\:grid-cols-3 {
+            @media (width >= 64rem) {
+              grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+          }
+          .lg\:grid-cols-4 {
+            @media (width >= 64rem) {
+              grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+          }
+        }
+        @property --tw-space-y-reverse {
+          syntax: "*";
+          inherits: false;
+          initial-value: 0;
+        }
+        @property --tw-border-style {
+          syntax: "*";
+          inherits: false;
+          initial-value: solid;
+        }
+        @property --tw-gradient-position {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-gradient-from {
+          syntax: "<color>";
+          inherits: false;
+          initial-value: #0000;
+        }
+        @property --tw-gradient-via {
+          syntax: "<color>";
+          inherits: false;
+          initial-value: #0000;
+        }
+        @property --tw-gradient-to {
+          syntax: "<color>";
+          inherits: false;
+          initial-value: #0000;
+        }
+        @property --tw-gradient-stops {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-gradient-via-stops {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-gradient-from-position {
+          syntax: "<length-percentage>";
+          inherits: false;
+          initial-value: 0%;
+        }
+        @property --tw-gradient-via-position {
+          syntax: "<length-percentage>";
+          inherits: false;
+          initial-value: 50%;
+        }
+        @property --tw-gradient-to-position {
+          syntax: "<length-percentage>";
+          inherits: false;
+          initial-value: 100%;
+        }
+        @property --tw-leading {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-font-weight {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-tracking {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-shadow {
+          syntax: "*";
+          inherits: false;
+          initial-value: 0 0 #0000;
+        }
+        @property --tw-shadow-color {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-shadow-alpha {
+          syntax: "<percentage>";
+          inherits: false;
+          initial-value: 100%;
+        }
+        @property --tw-inset-shadow {
+          syntax: "*";
+          inherits: false;
+          initial-value: 0 0 #0000;
+        }
+        @property --tw-inset-shadow-color {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-inset-shadow-alpha {
+          syntax: "<percentage>";
+          inherits: false;
+          initial-value: 100%;
+        }
+        @property --tw-ring-color {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-ring-shadow {
+          syntax: "*";
+          inherits: false;
+          initial-value: 0 0 #0000;
+        }
+        @property --tw-inset-ring-color {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-inset-ring-shadow {
+          syntax: "*";
+          inherits: false;
+          initial-value: 0 0 #0000;
+        }
+        @property --tw-ring-inset {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-ring-offset-width {
+          syntax: "<length>";
+          inherits: false;
+          initial-value: 0px;
+        }
+        @property --tw-ring-offset-color {
+          syntax: "*";
+          inherits: false;
+          initial-value: #fff;
+        }
+        @property --tw-ring-offset-shadow {
+          syntax: "*";
+          inherits: false;
+          initial-value: 0 0 #0000;
+        }
+        @property --tw-blur {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-brightness {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-contrast {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-grayscale {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-hue-rotate {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-invert {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-opacity {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-saturate {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-sepia {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-drop-shadow {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-drop-shadow-color {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-drop-shadow-alpha {
+          syntax: "<percentage>";
+          inherits: false;
+          initial-value: 100%;
+        }
+        @property --tw-drop-shadow-size {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-blur {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-brightness {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-contrast {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-grayscale {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-hue-rotate {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-invert {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-opacity {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-saturate {
+          syntax: "*";
+          inherits: false;
+        }
+        @property --tw-backdrop-sepia {
+          syntax: "*";
+          inherits: false;
+        }
+        @keyframes pulse {
+          50% {
+            opacity: 0.5;
+          }
+        }
+
+      :focus-visible {
+        outline: 2px solid var(--color-primary);
+        outline-offset: 2px;
+      }
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        z-index: 999;
+        padding: 0.5rem 1rem;
+        background: var(--color-primary);
+        color: var(--color-primary-foreground);
+      }
+      .skip-link:focus-visible {
+        left: 1rem;
+        top: 1rem;
+      }
+
+      /* Header resume button visibility (export lacks sm:inline-flex utility) */
+      .resume-link {
+        display: inline-flex;
+      }
+      @media (max-width: 39.99rem) {
+        .resume-link {
+          display: none;
+        }
+      }
+
+      /* Mobile nav bar: horizontal strip below logo row (utilities not in inlined Tailwind) */
+      .mobile-nav-bar {
+        border-top: 1px solid var(--color-border);
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+      }
+      /* Inlined export has no .md:hidden — hide this bar from md up (same 48rem as Tailwind md) */
+      @media (min-width: 48rem) {
+        .mobile-nav-bar {
+          display: none;
+        }
+      }
+      .mobile-nav-bar::-webkit-scrollbar {
+        height: 4px;
+      }
+      .mobile-nav-bar::-webkit-scrollbar-thumb {
+        background: var(--color-border);
+        border-radius: 999px;
+      }
+      .mobile-nav-bar-inner {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 1.25rem;
+        padding-block: 0.75rem;
+        width: max-content;
+        min-width: 100%;
+        box-sizing: border-box;
+      }
+      .mobile-nav-bar-inner a {
+        flex-shrink: 0;
+        white-space: nowrap;
+        font-size: var(--text-sm);
+        font-weight: var(--font-weight-medium);
+        color: var(--color-muted-foreground);
+        text-decoration: none;
+        transition: color var(--default-transition-duration)
+          var(--default-transition-timing-function);
+      }
+      .mobile-nav-bar-inner a:hover,
+      .mobile-nav-bar-inner a:focus-visible {
+        color: var(--color-primary);
+      }
+
+      /* Header in-page nav links (desktop row) */
+      header nav .max-w-6xl > div:first-child a[href^="#"]:not(.bg-primary):not(.text-primary) {
+        transition: color var(--default-transition-duration)
+          var(--default-transition-timing-function);
+      }
+      header nav .max-w-6xl > div:first-child a[href^="#"]:not(.bg-primary):not(.text-primary):hover,
+      header nav .max-w-6xl > div:first-child a[href^="#"]:not(.bg-primary):not(.text-primary):focus-visible {
+        color: var(--color-primary);
+      }
+
+      /* Footer text links: accent on hover */
+      footer a[href] {
+        transition: color var(--default-transition-duration)
+          var(--default-transition-timing-function);
+      }
+      footer a[href]:hover,
+      footer a[href]:focus-visible {
+        color: var(--color-primary);
+      }
+
+      /* Logo carousel — websites built (arrows sit outside the scroll track) */
+      .site-carousel-shell {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.75rem;
+      }
+      .site-carousel {
+        flex: 1 1 auto;
+        min-width: 0;
+        display: flex;
+        gap: 1rem;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+        padding: 0.5rem 0 1rem;
+        margin: 0;
+      }
+      @media (max-width: 47.99rem) {
+        .site-carousel-shell {
+          gap: 0.5rem;
+        }
+      }
+      .site-carousel::-webkit-scrollbar {
+        height: 6px;
+      }
+      .site-carousel::-webkit-scrollbar-thumb {
+        background: var(--color-border);
+        border-radius: 999px;
+      }
+      .site-carousel-card {
+        flex: 0 0 auto;
+        scroll-snap-align: start;
+        width: min(220px, 72vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 5.5rem;
+        padding: 1rem 1.25rem;
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        background: var(--color-secondary);
+        text-decoration: none;
+        color: inherit;
+        transition:
+          border-color var(--default-transition-duration)
+            var(--default-transition-timing-function),
+          background-color var(--default-transition-duration)
+            var(--default-transition-timing-function),
+          box-shadow var(--default-transition-duration)
+            var(--default-transition-timing-function);
+      }
+      .site-carousel-card:hover,
+      .site-carousel-card:focus-visible {
+        border-color: var(--color-primary);
+        box-shadow: 0 0 0 1px color-mix(in oklab, var(--color-primary) 35%, transparent);
+      }
+      .site-carousel-card img {
+        max-width: 100%;
+        max-height: 3rem;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+      }
+      .site-carousel-nav {
+        flex: 0 0 auto;
+        align-self: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: var(--radius-md);
+        border: 1px solid var(--color-border);
+        background: var(--color-background);
+        color: var(--color-foreground);
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        line-height: 1;
+        transition:
+          border-color var(--default-transition-duration)
+            var(--default-transition-timing-function),
+          background-color var(--default-transition-duration)
+            var(--default-transition-timing-function);
+      }
+      @media (max-width: 47.99rem) {
+        .site-carousel-nav {
+          width: 2.25rem;
+          height: 2.25rem;
+          font-size: 1.1rem;
+        }
+      }
+      .site-carousel-nav:hover,
+      .site-carousel-nav:focus-visible {
+        border-color: var(--color-primary);
+        color: var(--color-primary);
+      }
+      .site-carousel-nav:focus-visible {
+        outline: 2px solid var(--color-primary);
+        outline-offset: 2px;
+      }
+
+      /* Solid primary buttons / links (bundle lacks hover:bg-* for primary) */
+      a.bg-primary:hover,
+      button.bg-primary:hover {
+        background-color: color-mix(in oklab, var(--color-primary) 82%, black);
+      }
+      @supports not (color: color-mix(in lab, red, red)) {
+        a.bg-primary:hover,
+        button.bg-primary:hover {
+          background-color: #0891b2;
+        }
+      }
+      a.bg-primary:focus-visible,
+      button.bg-primary:focus-visible {
+        background-color: color-mix(in oklab, var(--color-primary) 82%, black);
+      }
+      @supports not (color: color-mix(in lab, red, red)) {
+        a.bg-primary:focus-visible,
+        button.bg-primary:focus-visible {
+          background-color: #0891b2;
+        }
+      }
+
+        @layer properties {
+          @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or
+            ((-moz-orient: inline) and (not (color: rgb(from red r g b)))) {
+            *,
+            ::before,
+            ::after,
+            ::backdrop {
+              --tw-space-y-reverse: 0;
+              --tw-border-style: solid;
+              --tw-gradient-position: initial;
+              --tw-gradient-from: #0000;
+              --tw-gradient-via: #0000;
+              --tw-gradient-to: #0000;
+              --tw-gradient-stops: initial;
+              --tw-gradient-via-stops: initial;
+              --tw-gradient-from-position: 0%;
+              --tw-gradient-via-position: 50%;
+              --tw-gradient-to-position: 100%;
+              --tw-leading: initial;
+              --tw-font-weight: initial;
+              --tw-tracking: initial;
+              --tw-shadow: 0 0 #0000;
+              --tw-shadow-color: initial;
+              --tw-shadow-alpha: 100%;
+              --tw-inset-shadow: 0 0 #0000;
+              --tw-inset-shadow-color: initial;
+              --tw-inset-shadow-alpha: 100%;
+              --tw-ring-color: initial;
+              --tw-ring-shadow: 0 0 #0000;
+              --tw-inset-ring-color: initial;
+              --tw-inset-ring-shadow: 0 0 #0000;
+              --tw-ring-inset: initial;
+              --tw-ring-offset-width: 0px;
+              --tw-ring-offset-color: #fff;
+              --tw-ring-offset-shadow: 0 0 #0000;
+              --tw-blur: initial;
+              --tw-brightness: initial;
+              --tw-contrast: initial;
+              --tw-grayscale: initial;
+              --tw-hue-rotate: initial;
+              --tw-invert: initial;
+              --tw-opacity: initial;
+              --tw-saturate: initial;
+              --tw-sepia: initial;
+              --tw-drop-shadow: initial;
+              --tw-drop-shadow-color: initial;
+              --tw-drop-shadow-alpha: 100%;
+              --tw-drop-shadow-size: initial;
+              --tw-backdrop-blur: initial;
+              --tw-backdrop-brightness: initial;
+              --tw-backdrop-contrast: initial;
+              --tw-backdrop-grayscale: initial;
+              --tw-backdrop-hue-rotate: initial;
+              --tw-backdrop-invert: initial;
+              --tw-backdrop-opacity: initial;
+              --tw-backdrop-saturate: initial;
+              --tw-backdrop-sepia: initial;
+            }
+          }
+        }
+      
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+<div id="main-content" class="min-h-screen bg-background font-body text-foreground">
+        <header>
+          <nav
+          class="border-b border-border bg-background/80 backdrop-blur-md sticky top-0 z-50"
+          aria-label="Primary"
+        >
+          <div class="max-w-6xl mx-auto px-6">
+            <div class="flex h-16 items-center justify-between gap-4">
+            <a
+              href="#hero"
+              class="font-headings font-bold text-xl tracking-tight text-primary shrink-0"
+            >
+              <span>~/ROG-DEV</span
+              ><span class="animate-pulse">_</span>
+            </a>
+            <div
+              class="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground"
+            >
+              <a class="text-foreground" href="#about">About</a>
+              <a href="#services">Services</a>
+              <a href="#projects">Projects</a>
+              <a href="#sites">Websites</a>
+              <a href="#process">Process</a>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <a
+                href="./resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="resume-link items-center justify-center rounded-md px-3 py-2 text-sm font-medium transition-colors bg-transparent border border-border text-foreground hover:bg-muted hover:border-primary"
+                >Download my Resume</a
+              >
+              <a
+                href="mailto:alonzo.rogze@gmail.com"
+                class="inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-colors bg-primary text-primary-foreground"
+                >Hire Me</a
+              >
+            </div>
+          </div>
+          <div class="mobile-nav-bar">
+            <div class="mobile-nav-bar-inner">
+              <a href="#about">About</a>
+              <a href="#services">Services</a>
+              <a href="#projects">Projects</a>
+              <a href="#sites">Websites</a>
+              <a href="#process">Process</a>
+              <a
+                href="./resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Resume</a
+              >
+            </div>
+          </div>
+          </div>
+        </nav>
+        </header>
+        <main>
+        <section
+          id="hero"
+          class="py-12 px-4 pt-32 pb-24 border-b border-border bg-background relative overflow-hidden"
+        >
+          <div class="max-w-6xl mx-auto w-full">
+            <div
+              class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"
+            ></div>
+            <div
+              class="absolute left-0 right-0 top-0 -z-10 m-auto h-[310px] w-[310px] rounded-full bg-primary opacity-20 blur-[100px]"
+            ></div>
+            <div class="relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+              <div class="max-w-3xl">
+                <h1
+                  class="text-3xl md:text-4xl font-headings font-bold text-foreground leading-tight tracking-tight mb-6"
+                >
+                  <span
+                    >WordPress Developer Focused on Speed, Performance, and
+                    Custom Solutions</span
+                  >
+                </h1>
+                <p
+                  class="text-xl text-muted-foreground leading-relaxed mb-10 max-w-xl"
+                >
+                  <span
+                    >I build fast, scalable, and conversion-ready WordPress
+                    websites using modern development practices, custom plugins,
+                    and Gutenberg blocks.</span
+                  >
+                </p>
+                <div class="flex flex-wrap gap-4">
+                  <a
+                    href="https://github.com/rogel-dev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center font-medium rounded-md px-6 py-3 text-sm transition-colors bg-primary text-primary-foreground"
+                    ><span>View My Work</span></a
+                  ><a
+                    href="mailto:alonzo.rogze@gmail.com"
+                    class="inline-flex items-center justify-center font-medium rounded-md px-6 py-3 text-sm transition-colors bg-secondary text-secondary-foreground border border-border hover:bg-muted hover:border-primary"
+                    ><span>Hire Me</span></a
+                  >
+                </div>
+              </div>
+              <div class="relative hidden lg:block">
+                <div
+                  class="absolute inset-0 bg-primary/20 blur-3xl rounded-full"
+                ></div>
+                <div
+                  class="relative border border-border rounded-lg overflow-hidden bg-secondary shadow-2xl shadow-primary/10"
+                >
+                  <div
+                    class="h-10 bg-secondary border-b border-border flex items-center px-4 gap-2"
+                  >
+                    <div class="w-3 h-3 rounded-full bg-border"></div>
+                    <div class="w-3 h-3 rounded-full bg-border"></div>
+                    <div class="w-3 h-3 rounded-full bg-border"></div>
+                    <div
+                      class="ml-4 text-xs font-headings text-muted-foreground"
+                    >
+                      <span
+                        >~/dev-environment.sh</span
+                      >
+                    </div>
+                  </div>
+                  <div class="relative aspect-[4/3]">
+                    <img
+                      src="https://firebasestorage.googleapis.com/v0/b/banani-prod.appspot.com/o/reference-images%2F30f59aa1-eba8-4786-856c-49561dd2b3e3?alt=media&amp;token=30f63986-7327-473c-b13c-1eef5a93a450"
+                      alt="Developer portrait"
+                      class="w-full h-full object-cover"
+                      width="800"
+                      height="600"
+                      decoding="async"
+                      fetchpriority="high"
+                    />
+                    <div
+                      class="absolute inset-0 bg-gradient-to-tr from-background/30 via-transparent to-primary/10 pointer-events-none"
+                      aria-hidden="true"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="about" class="py-12 px-4 bg-background">
+          <div class="max-w-6xl mx-auto w-full">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+              <div>
+                <div class="mb-8 max-w-2xl">
+                  <h2
+                    class="text-2xl md:text-4xl font-headings font-bold text-foreground tracking-tight mb-3"
+                  >
+                    <span
+                      >About Me</span
+                    >
+                  </h2>
+                </div>
+                <div
+                  class="space-y-4 text-secondary-foreground leading-relaxed"
+                >
+                  <p>
+                    <span
+                      >I’m a WordPress Developer with 6+ years of experience
+                      building custom, high-performance websites.</span
+                    >
+                  </p>
+                  <p>
+                    <span
+                      >I specialize in creating scalable solutions—from custom
+                      plugins and Gutenberg blocks to optimized websites that
+                      load fast and perform well in real-world use.</span
+                    >
+                  </p>
+                  <p>
+                    <span
+                      >I focus on writing clean, maintainable code and
+                      delivering work that helps clients achieve their business
+                      goals.</span
+                    >
+                  </p>
+                </div>
+                <div class="mt-8">
+                  <h4
+                    class="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-4"
+                  >
+                    <span
+                      >Tech Stack</span
+                    >
+                  </h4>
+                  <div class="flex flex-wrap gap-2">
+                    <div
+                      class="inline-flex items-center px-3 py-1.5 rounded-md bg-secondary border border-border text-xs font-headings font-medium text-secondary-foreground"
+                    >
+                      <span class="text-primary mr-1.5">&gt;</span>
+                      <span
+                        >WordPress</span
+                      >
+                    </div>
+                    <div
+                      class="inline-flex items-center px-3 py-1.5 rounded-md bg-secondary border border-border text-xs font-headings font-medium text-secondary-foreground"
+                    >
+                      <span class="text-primary mr-1.5">&gt;</span>
+                      <span
+                        >PHP (OOP)</span
+                      >
+                    </div>
+                    <div
+                      class="inline-flex items-center px-3 py-1.5 rounded-md bg-secondary border border-border text-xs font-headings font-medium text-secondary-foreground"
+                    >
+                      <span class="text-primary mr-1.5">&gt;</span>
+                      <span
+                        >JavaScript / React</span
+                      >
+                    </div>
+                    <div
+                      class="inline-flex items-center px-3 py-1.5 rounded-md bg-secondary border border-border text-xs font-headings font-medium text-secondary-foreground"
+                    >
+                      <span class="text-primary mr-1.5">&gt;</span>
+                      <span
+                        >HTML / CSS</span
+                      >
+                    </div>
+                    <div
+                      class="inline-flex items-center px-3 py-1.5 rounded-md bg-secondary border border-border text-xs font-headings font-medium text-secondary-foreground"
+                    >
+                      <span class="text-primary mr-1.5">&gt;</span>
+                      <span
+                        >Git</span
+                      >
+                    </div>
+                    <div
+                      class="inline-flex items-center px-3 py-1.5 rounded-md bg-secondary border border-border text-xs font-headings font-medium text-secondary-foreground"
+                    >
+                      <span class="text-primary mr-1.5">&gt;</span>
+                      <span
+                        >Performance / SEO</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="bg-muted rounded-xl p-8 border border-border font-headings relative overflow-hidden"
+              >
+                <div class="absolute top-4 right-4 text-border opacity-50">
+                  <iconify-icon aria-hidden="true"
+                    icon="lucide:binary"
+                    class="block size-[64px]"
+                    style="font-size: 64px"
+                  ></iconify-icon>
+                </div>
+                <h3 class="text-xl font-bold mb-6 text-primary">
+                  <span
+                    >// Why Hire Me</span
+                  >
+                </h3>
+                <ul class="space-y-4 relative z-10">
+                  <li class="flex items-center gap-3 text-secondary-foreground">
+                    <div class="bg-primary/10 text-primary rounded-full p-1">
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:check"
+                        class="block size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon>
+                    </div>
+                    <span
+                      >6+ years of WordPress experience</span
+                    >
+                  </li>
+                  <li class="flex items-center gap-3 text-secondary-foreground">
+                    <div class="bg-primary/10 text-primary rounded-full p-1">
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:check"
+                        class="block size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon>
+                    </div>
+                    <span
+                      >Focus on performance and scalability</span
+                    >
+                  </li>
+                  <li class="flex items-center gap-3 text-secondary-foreground">
+                    <div class="bg-primary/10 text-primary rounded-full p-1">
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:check"
+                        class="block size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon>
+                    </div>
+                    <span
+                      >Clean, maintainable code</span
+                    >
+                  </li>
+                  <li class="flex items-center gap-3 text-secondary-foreground">
+                    <div class="bg-primary/10 text-primary rounded-full p-1">
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:check"
+                        class="block size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon>
+                    </div>
+                    <span
+                      >Reliable and easy to work with</span
+                    >
+                  </li>
+                  <li class="flex items-center gap-3 text-secondary-foreground">
+                    <div class="bg-primary/10 text-primary rounded-full p-1">
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:check"
+                        class="block size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon>
+                    </div>
+                    <span
+                      >Clear communication</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="services"
+          class="py-12 px-4 bg-secondary/30 border-y border-border"
+        >
+          <div class="max-w-6xl mx-auto w-full">
+            <div class="mb-8 max-w-2xl">
+              <h2
+                class="text-2xl md:text-4xl font-headings font-bold text-foreground tracking-tight mb-3"
+              >
+                <span
+                  >Services</span
+                >
+              </h2>
+              <p class="text-base text-muted-foreground">
+                <span
+                  >Specialized solutions tailored for performance and
+                  scale.</span
+                >
+              </p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div
+                class="bg-background border border-border rounded-lg p-6 flex flex-col gap-4 relative overflow-hidden group"
+              >
+                <div
+                  class="absolute top-0 left-0 w-1 h-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"
+                ></div>
+                <div
+                  class="w-12 h-12 rounded-lg bg-secondary border border-border flex items-center justify-center text-primary"
+                >
+                  <iconify-icon aria-hidden="true"
+                    icon="lucide:code-2"
+                    class="block size-[24px]"
+                    style="font-size: 24px"
+                  ></iconify-icon>
+                </div>
+                <div>
+                  <h3
+                    class="text-lg font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Custom WP Development</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm leading-relaxed">
+                    <span
+                      >Custom-built websites tailored to your requirements using
+                      clean and scalable code.</span
+                    >
+                  </p>
+                </div>
+              </div>
+              <div
+                class="bg-background border border-border rounded-lg p-6 flex flex-col gap-4 relative overflow-hidden group"
+              >
+                <div
+                  class="absolute top-0 left-0 w-1 h-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"
+                ></div>
+                <div
+                  class="w-12 h-12 rounded-lg bg-secondary border border-border flex items-center justify-center text-primary"
+                >
+                  <iconify-icon aria-hidden="true"
+                    icon="lucide:blocks"
+                    class="block size-[24px]"
+                    style="font-size: 24px"
+                  ></iconify-icon>
+                </div>
+                <div>
+                  <h3
+                    class="text-lg font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Plugin Development</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm leading-relaxed">
+                    <span
+                      >Development of custom plugins using object-oriented
+                      programming for flexible functionality.</span
+                    >
+                  </p>
+                </div>
+              </div>
+              <div
+                class="bg-background border border-border rounded-lg p-6 flex flex-col gap-4 relative overflow-hidden group"
+              >
+                <div
+                  class="absolute top-0 left-0 w-1 h-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"
+                ></div>
+                <div
+                  class="w-12 h-12 rounded-lg bg-secondary border border-border flex items-center justify-center text-primary"
+                >
+                  <iconify-icon aria-hidden="true"
+                    icon="lucide:layout-template"
+                    class="block size-[24px]"
+                    style="font-size: 24px"
+                  ></iconify-icon>
+                </div>
+                <div>
+                  <h3
+                    class="text-lg font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Gutenberg Blocks</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm leading-relaxed">
+                    <span
+                      >Reusable, dynamic blocks that make content management
+                      easier and more efficient.</span
+                    >
+                  </p>
+                </div>
+              </div>
+              <div
+                class="bg-background border border-border rounded-lg p-6 flex flex-col gap-4 relative overflow-hidden group"
+              >
+                <div
+                  class="absolute top-0 left-0 w-1 h-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"
+                ></div>
+                <div
+                  class="w-12 h-12 rounded-lg bg-secondary border border-border flex items-center justify-center text-primary"
+                >
+                  <iconify-icon aria-hidden="true"
+                    icon="lucide:zap"
+                    class="block size-[24px]"
+                    style="font-size: 24px"
+                  ></iconify-icon>
+                </div>
+                <div>
+                  <h3
+                    class="text-lg font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Speed Optimization</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm leading-relaxed">
+                    <span
+                      >Improving Core Web Vitals, load time, and overall website
+                      performance.</span
+                    >
+                  </p>
+                </div>
+              </div>
+              <div
+                class="bg-background border border-border rounded-lg p-6 flex flex-col gap-4 relative overflow-hidden group"
+              >
+                <div
+                  class="absolute top-0 left-0 w-1 h-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"
+                ></div>
+                <div
+                  class="w-12 h-12 rounded-lg bg-secondary border border-border flex items-center justify-center text-primary"
+                >
+                  <iconify-icon aria-hidden="true"
+                    icon="lucide:search"
+                    class="block size-[24px]"
+                    style="font-size: 24px"
+                  ></iconify-icon>
+                </div>
+                <div>
+                  <h3
+                    class="text-lg font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >SEO-Friendly Dev</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm leading-relaxed">
+                    <span
+                      >Building websites with proper structure and best
+                      practices for search visibility.</span
+                    >
+                  </p>
+                </div>
+              </div>
+              <div
+                class="bg-background border border-border rounded-lg p-6 flex flex-col gap-4 relative overflow-hidden group"
+              >
+                <div
+                  class="absolute top-0 left-0 w-1 h-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"
+                ></div>
+                <div
+                  class="w-12 h-12 rounded-lg bg-secondary border border-border flex items-center justify-center text-primary"
+                >
+                  <iconify-icon aria-hidden="true"
+                    icon="lucide:paint-bucket"
+                    class="block size-[24px]"
+                    style="font-size: 24px"
+                  ></iconify-icon>
+                </div>
+                <div>
+                  <h3
+                    class="text-lg font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Page Builders</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm leading-relaxed">
+                    <span
+                      >Experience with Elementor, Gutenberg, and other modern
+                      visual builders.</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="projects" class="py-12 px-4 bg-background">
+          <div class="max-w-6xl mx-auto w-full">
+            <div class="mb-8 max-w-2xl">
+              <h2
+                class="text-2xl md:text-4xl font-headings font-bold text-foreground tracking-tight mb-3"
+              >
+                <span
+                  >Recent work</span
+                >
+              </h2>
+              <p class="text-base text-muted-foreground">
+                <span
+                  >A selection of my recent technical solutions and
+                  implementations.</span
+                >
+              </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+              <div
+                class="bg-background border border-border rounded-lg overflow-hidden flex flex-col h-full group hover:border-primary transition-colors"
+              >
+                <div
+                  class="h-10 bg-secondary flex items-center px-4 border-b border-border gap-2"
+                >
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                </div>
+                <div
+                  class="h-48 border-b border-border w-full relative overflow-hidden"
+                >
+                  <img
+                    alt="Preview: custom API integration project"
+                    loading="lazy"
+                    decoding="async"
+                    style="aspect-ratio: 16/9"
+                    src="https://storage.googleapis.com/banani-generated-images/generated-images/09628c17-8d96-4571-a584-297967a82e2e.jpg"
+                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity mix-blend-luminosity"
+                  />
+                  <div
+                    class="absolute inset-0 bg-primary/10 mix-blend-overlay"
+                  ></div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow relative">
+                  <div
+                    class="absolute top-6 right-6 text-primary opacity-20 group-hover:opacity-100 transition-opacity"
+                  >
+                    <iconify-icon aria-hidden="true"
+                      icon="lucide:braces"
+                      class="block size-[24px]"
+                      style="font-size: 24px"
+                    ></iconify-icon>
+                  </div>
+                  <h3
+                    class="text-xl font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Custom API Integration Plugin</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm mb-4 font-headings">
+                    <span
+                      >Built a custom plugin to connect WordPress with external
+                      APIs.</span
+                    >
+                  </p>
+                  <ul class="flex flex-col gap-2 mb-6 flex-grow">
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Secure API handling</span
+                        ></span
+                      >
+                    </li>
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Automated data synchronization</span
+                        ></span
+                      >
+                    </li>
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Scalable architecture</span
+                        ></span
+                      >
+                    </li>
+                  </ul>
+                  <div
+                    class="bg-secondary/50 rounded-md p-3 border border-border/50 mt-auto font-headings"
+                  >
+                    <p class="text-xs font-semibold text-primary mb-1">
+                      //
+                      <span
+                        >Result</span
+                      >
+                    </p>
+                    <p class="text-sm text-secondary-foreground">
+                      <span
+                        >Result: Reduced manual work and improved
+                        efficiency.</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="bg-background border border-border rounded-lg overflow-hidden flex flex-col h-full group hover:border-primary transition-colors"
+              >
+                <div
+                  class="h-10 bg-secondary flex items-center px-4 border-b border-border gap-2"
+                >
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                </div>
+                <div
+                  class="h-48 border-b border-border w-full relative overflow-hidden"
+                >
+                  <img
+                    alt="Preview: custom API integration project"
+                    loading="lazy"
+                    decoding="async"
+                    style="aspect-ratio: 16/9"
+                    src="https://storage.googleapis.com/banani-generated-images/generated-images/bc29b664-b670-45ce-9212-09983a155d6d.jpg"
+                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity mix-blend-luminosity"
+                  />
+                  <div
+                    class="absolute inset-0 bg-primary/10 mix-blend-overlay"
+                  ></div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow relative">
+                  <div
+                    class="absolute top-6 right-6 text-primary opacity-20 group-hover:opacity-100 transition-opacity"
+                  >
+                    <iconify-icon aria-hidden="true"
+                      icon="lucide:braces"
+                      class="block size-[24px]"
+                      style="font-size: 24px"
+                    ></iconify-icon>
+                  </div>
+                  <h3
+                    class="text-xl font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Performance Optimization</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm mb-4 font-headings">
+                    <span
+                      >Optimized a slow WordPress site for speed and
+                      performance.</span
+                    >
+                  </p>
+                  <ul class="flex flex-col gap-2 mb-6 flex-grow">
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Reduced load time significantly</span
+                        ></span
+                      >
+                    </li>
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Improved Core Web Vitals</span
+                        ></span
+                      >
+                    </li>
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Optimized assets and scripts</span
+                        ></span
+                      >
+                    </li>
+                  </ul>
+                  <div
+                    class="bg-secondary/50 rounded-md p-3 border border-border/50 mt-auto font-headings"
+                  >
+                    <p class="text-xs font-semibold text-primary mb-1">
+                      //
+                      <span
+                        >Result</span
+                      >
+                    </p>
+                    <p class="text-sm text-secondary-foreground">
+                      <span
+                        >Result: Better user experience and engagement.</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="bg-background border border-border rounded-lg overflow-hidden flex flex-col h-full group hover:border-primary transition-colors"
+              >
+                <div
+                  class="h-10 bg-secondary flex items-center px-4 border-b border-border gap-2"
+                >
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                </div>
+                <div
+                  class="h-48 border-b border-border w-full relative overflow-hidden"
+                >
+                  <img
+                    alt="Preview: performance optimization project"
+                    loading="lazy"
+                    decoding="async"
+                    style="aspect-ratio: 16/9"
+                    src="https://storage.googleapis.com/banani-generated-images/generated-images/bffc30ee-c349-4454-934b-e5005bee63df.jpg"
+                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity mix-blend-luminosity"
+                  />
+                  <div
+                    class="absolute inset-0 bg-primary/10 mix-blend-overlay"
+                  ></div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow relative">
+                  <div
+                    class="absolute top-6 right-6 text-primary opacity-20 group-hover:opacity-100 transition-opacity"
+                  >
+                    <iconify-icon aria-hidden="true"
+                      icon="lucide:braces"
+                      class="block size-[24px]"
+                      style="font-size: 24px"
+                    ></iconify-icon>
+                  </div>
+                  <h3
+                    class="text-xl font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Custom Gutenberg Blocks</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm mb-4 font-headings">
+                    <span
+                      >Developed reusable blocks for flexible content
+                      management.</span
+                    >
+                  </p>
+                  <ul class="flex flex-col gap-2 mb-6 flex-grow">
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Dynamic and editable components</span
+                        ></span
+                      >
+                    </li>
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >User-friendly editor experience</span
+                        ></span
+                      >
+                    </li>
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Scalable structure</span
+                        ></span
+                      >
+                    </li>
+                  </ul>
+                  <div
+                    class="bg-secondary/50 rounded-md p-3 border border-border/50 mt-auto font-headings"
+                  >
+                    <p class="text-xs font-semibold text-primary mb-1">
+                      //
+                      <span
+                        >Result</span
+                      >
+                    </p>
+                    <p class="text-sm text-secondary-foreground">
+                      <span
+                        >Result: Faster content updates and consistency.</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="bg-background border border-border rounded-lg overflow-hidden flex flex-col h-full group hover:border-primary transition-colors"
+              >
+                <div
+                  class="h-10 bg-secondary flex items-center px-4 border-b border-border gap-2"
+                >
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                  <div class="w-3 h-3 rounded-full bg-border"></div>
+                </div>
+                <div
+                  class="h-48 border-b border-border w-full relative overflow-hidden"
+                >
+                  <img
+                    alt="Preview: conversion-focused landing project"
+                    loading="lazy"
+                    decoding="async"
+                    style="aspect-ratio: 16/9"
+                    src="https://storage.googleapis.com/banani-generated-images/generated-images/08d89c96-4a2f-45de-a14e-a3fef9a6b2a7.jpg"
+                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity mix-blend-luminosity"
+                  />
+                  <div
+                    class="absolute inset-0 bg-primary/10 mix-blend-overlay"
+                  ></div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow relative">
+                  <div
+                    class="absolute top-6 right-6 text-primary opacity-20 group-hover:opacity-100 transition-opacity"
+                  >
+                    <iconify-icon aria-hidden="true"
+                      icon="lucide:braces"
+                      class="block size-[24px]"
+                      style="font-size: 24px"
+                    ></iconify-icon>
+                  </div>
+                  <h3
+                    class="text-xl font-headings font-semibold text-foreground mb-2"
+                  >
+                    <span
+                      >Conversion-Focused Landing</span
+                    >
+                  </h3>
+                  <p class="text-muted-foreground text-sm mb-4 font-headings">
+                    <span
+                      >Developed a modern landing page using Elementor.</span
+                    >
+                  </p>
+                  <ul class="flex flex-col gap-2 mb-6 flex-grow">
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Clean and responsive design</span
+                        ></span
+                      >
+                    </li>
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Optimized for conversions</span
+                        ></span
+                      >
+                    </li>
+                    <li
+                      class="flex items-start gap-2 text-sm text-secondary-foreground"
+                    >
+                      <iconify-icon aria-hidden="true"
+                        icon="lucide:chevron-right"
+                        class="block text-primary shrink-0 mt-0.5 size-[16px]"
+                        style="font-size: 16px"
+                      ></iconify-icon
+                      ><span
+                        ><span
+                          >Fast loading</span
+                        ></span
+                      >
+                    </li>
+                  </ul>
+                  <div
+                    class="bg-secondary/50 rounded-md p-3 border border-border/50 mt-auto font-headings"
+                  >
+                    <p class="text-xs font-semibold text-primary mb-1">
+                      //
+                      <span
+                        >Result</span
+                      >
+                    </p>
+                    <p class="text-sm text-secondary-foreground">
+                      <span
+                        >Result: Increased conversions and improved user
+                        interaction.</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Carousel: set each <a href> to the live site and <img src> to hosted logo -->
+        <section id="sites" class="py-12 px-4 bg-background border-b border-border">
+          <div class="max-w-6xl mx-auto w-full">
+            <div class="mb-8 max-w-2xl mx-auto text-center md:text-left md:mx-0">
+              <h2
+                class="text-2xl md:text-4xl font-headings font-bold text-foreground tracking-tight mb-3"
+              >
+                <span>Websites I’ve built</span>
+              </h2>
+              <p class="text-base text-muted-foreground">
+                A selection of WordPress websites I’ve developed, focused on performance, scalability, and clean, maintainable code—built to meet real client needs and deliver reliable results.
+              </p>
+            </div>
+            <div class="site-carousel-shell">
+              <button
+                type="button"
+                class="site-carousel-nav site-carousel-nav--prev"
+                aria-label="Scroll websites backward"
+                data-carousel-prev="site-carousel"
+              >
+                ‹
+              </button>
+              <div
+                id="site-carousel"
+                class="site-carousel"
+                role="region"
+                aria-label="Website logos"
+                tabindex="0"
+              >
+                <a
+                  class="site-carousel-card"
+                  href="https://www.melindamcdougall.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="https://b4384219.smushcdn.com/4384219/wp-content/uploads/2026/01/mmd-logo-landscape.png?lossy=2&strip=1&webp=1"
+                    alt="MMD Logo"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <a
+                  class="site-carousel-card"
+                  href="https://www.landigo.co.uk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="https://www.landigo.co.uk/wp-content/uploads/2025/02/landigo-logo.png"
+                    alt="Client B — replace logo URL in HTML"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <a
+                  class="site-carousel-card"
+                  href="https://giantleapdigital.co.uk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="https://b3012373.smushcdn.com/3012373/wp-content/uploads/2023/02/cropped-cropped-cropped-Giant-Leap_Logos_Landscape-WHITE-e1700565979843.png?lossy=2&strip=1&webp=1"
+                    alt="Client C — replace logo URL in HTML"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <a
+                  class="site-carousel-card"
+                  href="https://amita.co.uk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="https://b3949326.smushcdn.com/3949326/wp-content/uploads/2026/04/amita-it-logo.webp?lossy=2&strip=1&webp=1"
+                    alt="Client D — replace logo URL in HTML"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <a
+                  class="site-carousel-card"
+                  href="https://myadvice.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="https://myadvice.com/wp-content/uploads/2023/05/logo-2.png.webp"
+                    alt="Client E — replace logo URL in HTML"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <a
+                  class="site-carousel-card"
+                  href="https://www.borderplant.co.uk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="https://www.borderplant.co.uk/wp-content/uploads/2022/05/border-plant-sales-logo.png"
+                    alt="Client E — replace logo URL in HTML"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <a
+                  class="site-carousel-card"
+                  href="https://middlewichmachinery.co.uk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="https://middlewichmachinery.co.uk/wp-content/uploads/2018/10/MM-logo-reversed.png"
+                    alt="Client E — replace logo URL in HTML"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <a
+                  class="site-carousel-card"
+                  href="https://www.selfstoragecentre.co.uk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="https://www.selfstoragecentre.co.uk/wp-content/uploads/SELF-STORAGE-CENTRE-LOGO-700x485-Retina.png"
+                    alt="Client E — replace logo URL in HTML"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+              </div>
+              <button
+                type="button"
+                class="site-carousel-nav site-carousel-nav--next"
+                aria-label="Scroll websites forward"
+                data-carousel-next="site-carousel"
+              >
+                ›
+              </button>
+            </div>
+          </div>
+        </section>
+        <section
+          id="process"
+          class="py-12 px-4 bg-secondary/30 border-y border-border"
+        >
+          <div class="max-w-6xl mx-auto w-full">
+            <div class="mb-8 max-w-2xl">
+              <h2
+                class="text-2xl md:text-4xl font-headings font-bold text-foreground tracking-tight mb-3"
+              >
+                <span
+                  >My Process</span
+                >
+              </h2>
+              <p class="text-base text-muted-foreground">
+                <span
+                  >A streamlined approach from concept to deployment.</span
+                >
+              </p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12">
+              <div class="flex flex-col gap-3">
+                <div
+                  class="w-10 h-10 rounded-md bg-secondary border border-border text-primary flex items-center justify-center font-headings font-bold text-lg"
+                >
+                  0<span>1</span>
+                </div>
+                <h3 class="text-lg font-headings font-semibold text-foreground">
+                  <span
+                    >Understand Requirements</span
+                  >
+                </h3>
+                <p class="text-muted-foreground text-sm">
+                  <span
+                    >I clarify your goals and technical needs.</span
+                  >
+                </p>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div
+                  class="w-10 h-10 rounded-md bg-secondary border border-border text-primary flex items-center justify-center font-headings font-bold text-lg"
+                >
+                  0<span>2</span>
+                </div>
+                <h3 class="text-lg font-headings font-semibold text-foreground">
+                  <span
+                    >Development</span
+                  >
+                </h3>
+                <p class="text-muted-foreground text-sm">
+                  <span
+                    >I build using clean, scalable solutions.</span
+                  >
+                </p>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div
+                  class="w-10 h-10 rounded-md bg-secondary border border-border text-primary flex items-center justify-center font-headings font-bold text-lg"
+                >
+                  0<span>3</span>
+                </div>
+                <h3 class="text-lg font-headings font-semibold text-foreground">
+                  <span
+                    >Optimization</span
+                  >
+                </h3>
+                <p class="text-muted-foreground text-sm">
+                  <span
+                    >I ensure performance, speed, and SEO.</span
+                  >
+                </p>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div
+                  class="w-10 h-10 rounded-md bg-secondary border border-border text-primary flex items-center justify-center font-headings font-bold text-lg"
+                >
+                  0<span>4</span>
+                </div>
+                <h3 class="text-lg font-headings font-semibold text-foreground">
+                  <span
+                    >Delivery</span
+                  >
+                </h3>
+                <p class="text-muted-foreground text-sm">
+                  <span
+                    >I deliver tested and production-ready work.</span
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="contact"
+          class="py-12 px-4 bg-secondary border border-border text-center py-24 rounded-lg my-12 mx-6 relative overflow-hidden"
+        >
+          <div class="max-w-6xl mx-auto w-full">
+            <div
+              class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"
+            ></div>
+            <div class="max-w-2xl mx-auto relative z-10">
+              <div class="text-primary mb-6 flex justify-center">
+                <iconify-icon aria-hidden="true"
+                  icon="lucide:cpu"
+                  class="block size-[48px]"
+                  style="font-size: 48px"
+                ></iconify-icon>
+              </div>
+              <h2 class="text-4xl font-headings font-bold mb-6 text-foreground">
+                <span
+                  >Need a fast and reliable WordPress developer?</span
+                >
+              </h2>
+              <p class="text-xl text-muted-foreground mb-10">
+                <span
+                  >Let’s build something that works, performs, and scales.</span
+                >
+              </p>
+              <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a
+                  href="mailto:alonzo.rogze@gmail.com"
+                  class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-4 rounded-md font-headings font-bold text-lg transition-colors"
+                  ><span>Hire Me</span></a
+                >
+                <a
+                  href="./resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center bg-transparent border border-border text-foreground px-8 py-4 rounded-md font-headings font-bold text-lg hover:bg-muted hover:border-primary transition-colors"
+                  ><span>Download my Resume</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+        </main>
+        <footer class="bg-background border-t border-border py-12 px-6">
+          <div
+            class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6"
+          >
+            <div
+              class="font-headings font-bold text-2xl tracking-tight text-primary"
+            >
+              <span
+                >~/ROG-DEV_</span
+              >
+            </div>
+            <div
+              class="flex flex-col items-center gap-4 text-muted-foreground text-sm md:flex-row md:gap-8"
+            >
+              <a
+                href="mailto:alonzo.rogze@gmail.com"
+                class="flex items-center gap-2 transition-colors"
+              >
+                <iconify-icon
+                  aria-hidden="true"
+                  icon="lucide:mail"
+                  class="block size-[16px]"
+                  style="font-size: 16px"
+                ></iconify-icon>
+                alonzo.rogze@gmail.com
+              </a>
+              <a
+                href="https://www.linkedin.com/in/rogel-alonzo-61242a1b8"
+                class="flex items-center gap-2 transition-colors"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <iconify-icon
+                  aria-hidden="true"
+                  icon="lucide:linkedin"
+                  class="block size-[16px]"
+                  style="font-size: 16px"
+                ></iconify-icon>
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/rogel-dev"
+                class="flex items-center gap-2 transition-colors"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <iconify-icon
+                  aria-hidden="true"
+                  icon="lucide:github"
+                  class="block size-[16px]"
+                  style="font-size: 16px"
+                ></iconify-icon>
+                rogel-dev
+              </a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    <script>
+      (function () {
+        var el = document.getElementById("site-carousel");
+        if (!el) return;
+        function step(dir) {
+          var w = Math.max(280, el.clientWidth * 0.72);
+          el.scrollBy({ left: dir * w, behavior: "smooth" });
+        }
+        document
+          .querySelector("[data-carousel-prev]")
+          ?.addEventListener("click", function () {
+            step(-1);
+          });
+        document
+          .querySelector("[data-carousel-next]")
+          ?.addEventListener("click", function () {
+            step(1);
+          });
+        el.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowLeft") {
+            step(-1);
+            e.preventDefault();
+          }
+          if (e.key === "ArrowRight") {
+            step(1);
+            e.preventDefault();
+          }
+        });
+      })();
+    </script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js" defer></script>
+  </body>
+</html>
