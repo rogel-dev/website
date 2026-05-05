@@ -7,7 +7,7 @@
       name="description"
       content="WordPress developer focused on speed, performance, and custom solutions."
     />
-    <title>~/ROG-DEV — WordPress Developer</title>
+    <title>Rog Dev — WordPress Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -1449,7 +1449,7 @@
         scroll-snap-type: x mandatory;
         scroll-behavior: smooth;
         -webkit-overflow-scrolling: touch;
-        scrollbar-width: thin;
+        scrollbar-width: none;
         padding: 0.5rem 0 1rem;
         margin: 0;
       }
@@ -1459,7 +1459,7 @@
         }
       }
       .site-carousel::-webkit-scrollbar {
-        height: 6px;
+        height: 0;
       }
       .site-carousel::-webkit-scrollbar-thumb {
         background: var(--color-border);
@@ -1620,6 +1620,14 @@
           }
         }
       
+      img.block.w-\[180px\].max-w-full.h-auto.object-contain.object-left {
+        width: 115px;
+      }
+
+      .pd-tb {
+        padding-top: 20px;
+        padding-bottom: 20px;
+      }
     </style>
   </head>
   <body>
@@ -1630,14 +1638,18 @@
           class="border-b border-border bg-background/80 backdrop-blur-md sticky top-0 z-50"
           aria-label="Primary"
         >
-          <div class="max-w-6xl mx-auto px-6">
-            <div class="flex h-16 items-center justify-between gap-4">
+          <div class="max-w-6xl mx-auto px-6 py-5 pd-tb">
+            <div class="flex min-h-16 items-center justify-between gap-4">
             <a
               href="#hero"
-              class="font-headings font-bold text-xl tracking-tight text-primary shrink-0"
+              class="inline-flex items-center shrink-0 min-w-0 py-1"
             >
-              <span>~/ROG-DEV</span
-              ><span class="animate-pulse">_</span>
+              <img
+                src="https://firebasestorage.googleapis.com/v0/b/banani-prod.appspot.com/o/reference-images%2F169434df-9a79-41f0-baf1-329c80de5a8f?alt=media&amp;token=0eb8872d-7746-4cbe-adbb-5df83d8f8eed"
+                alt="Rogel Alonzo"
+                class="block w-[180px] max-w-full h-auto object-contain object-left"
+                decoding="async"
+              />
             </a>
             <div
               class="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground"
@@ -1650,7 +1662,7 @@
             </div>
             <div class="flex items-center gap-2 shrink-0">
               <a
-                href="./resume.pdf"
+                href="https://drive.google.com/file/d/1RUZ82ogMvfwCKF6WgMzoAMuE7TPPWr2-/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="resume-link items-center justify-center rounded-md px-3 py-2 text-sm font-medium transition-colors bg-transparent border border-border text-foreground hover:bg-muted hover:border-primary"
@@ -1671,7 +1683,7 @@
               <a href="#sites">Websites</a>
               <a href="#process">Process</a>
               <a
-                href="./resume.pdf"
+                href="https://drive.google.com/file/d/1RUZ82ogMvfwCKF6WgMzoAMuE7TPPWr2-/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 >Resume</a
@@ -2882,7 +2894,7 @@
                   ><span>Hire Me</span></a
                 >
                 <a
-                  href="./resume.pdf"
+                  href="https://drive.google.com/file/d/1RUZ82ogMvfwCKF6WgMzoAMuE7TPPWr2-/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="inline-flex items-center justify-center bg-transparent border border-border text-foreground px-8 py-4 rounded-md font-headings font-bold text-lg hover:bg-muted hover:border-primary transition-colors"
@@ -2897,13 +2909,18 @@
           <div
             class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6"
           >
-            <div
-              class="font-headings font-bold text-2xl tracking-tight text-primary"
+            <a
+              href="#hero"
+              class="inline-flex items-center shrink-0 min-w-0"
             >
-              <span
-                >~/ROG-DEV_</span
-              >
-            </div>
+              <img
+                src="https://firebasestorage.googleapis.com/v0/b/banani-prod.appspot.com/o/reference-images%2F169434df-9a79-41f0-baf1-329c80de5a8f?alt=media&amp;token=0eb8872d-7746-4cbe-adbb-5df83d8f8eed"
+                alt="Rogel Alonzo"
+                class="block w-[180px] max-w-full h-auto object-contain object-left"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
             <div
               class="flex flex-col items-center gap-4 text-muted-foreground text-sm md:flex-row md:gap-8"
             >
